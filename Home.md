@@ -4,4 +4,4 @@
 
 ~~You might be looking to buy N134JB.~~
 
-~~Here you can find all the pictures, logs, and general information you need to know about N134JB before you buy.~~
+~~Here you can find all the pictures, logs, and general information you need to know.~~
