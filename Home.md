@@ -1,6 +1,6 @@
 # N134JB Van's Aircraft RV-6 ("Kismet")
 
-**N134JB is not for sale yet! It is still being happily flown regularly.**
+**N134JB is not for sale yet! It is still being flown regularly.**
 
 ~~You might be looking to buy N134JB.~~
 
