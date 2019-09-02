@@ -2,9 +2,26 @@
 
 ![](https://github.com/bmershon/N134JB/raw/master/photos/44147206140_46b7a43d2d_o.jpg)
 
+![](https://github.com/bmershon/N134JB/raw/master/photos/45241192044_3dd45687d0_o.jpg)
+
+![](https://github.com/bmershon/N134JB/raw/master/photos/46691979874_634c4f93c9_k.jpg)
+
+## Logbooks
+
+- [Scans](https://github.com/bmershon/N134JB/tree/master/documents)
+- [Spreadsheets](https://docs.google.com/spreadsheets/d/1Sqdb2azWLtiDmsB1kTmBeQn0X5Zit3Ya7j0iPgAK_sE/edit?usp=sharing)
+
+## Photos
+
+[Air-to-air shots of me taken just before Christmas 2018](https://www.flickr.com/photos/brooksmershon/albums/72157702303785731)
+
+## Videos
+
+[YouTube](https://www.youtube.com/user/BrooksMershon/videos). Lots of them!
+
 ## Why are you selling?
 
-I want to buy a Yak 55M. Real bad.
+**I want to buy a Yak 55M. Real bad.**
 
 ## Background
 
