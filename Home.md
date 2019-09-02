@@ -39,6 +39,7 @@ Most notably, N134JB received a new Catto 3-blade propeller pitched to perform w
 
 Since May 2019, flies at least once every two weeks. The first 6 months after purchasing in May 2019, it flew 4 days per week. Now I save myself for long trips, like Oshkosh and Reno and so on.
 
+* 200 mph, 8,000 ft, hot day, 2740 rpm, Catto 3-blade (pull power back for reasonable cruise, fuel flow, and rpms)
 * Lycoming O-320 making 160hp.
 * Compressions 72, 78, 78, 79 (May 2019)
 * Vetterman Exhaust
