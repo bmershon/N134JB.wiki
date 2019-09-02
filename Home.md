@@ -52,6 +52,7 @@ Since May 2019, flies at least once every two weeks. The first 6 months after pu
 
 * 200 mph, 8,000 ft, hot day, 2740 rpm, Catto 3-blade (pull power back for reasonable cruise, fuel flow, and rpms)
 * Lycoming O-320 making 160hp.
+* Tach ~1550 hours since new and counting
 * Compressions 72, 78, 78, 79 (May 2019)
 * Vetterman Exhaust
 * Slick mags
