@@ -72,6 +72,7 @@ Since May 2019, flies at least once every two weeks. The first 6 months after pu
 * Replaced with brand new fuel caps.
 * Replaced flap pushrods with new titanium hex pushrods from Van's. I didn't want the old tap-it-yourself builder installed ones.
 * June 2019 Transponder check. New cable to replace worn transponder coax.
+* Excellent canopy cover. Custom fit and custom matched color. Sexy.
 
 ## Squawks/TODO
 
