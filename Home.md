@@ -29,11 +29,22 @@
 
 ## Background
 
-N134JB was built in one year by EAA Tech Jim Bengston from 1993 to 1994. It was flown 1,300 hours before it was purchased by Brooks Mershon in May 2018. From May 2018 to date, Brooks flew N134JB regularly, making 391 landings over the course of 261 hours of flying. And still counting.
+N134JB was built in one year by EAA Tech Jim Bengston from 1993 to 1994. It was flown 1,300 hours before it was purchased by Brooks Mershon in May 2018. From May 2018 to date, Brooks flew N134JB regularly, making 391 landings over the course of 261 hours of flying. And still counting. Maintained meticulously and carefully looked after by friends of the owner who have an interest in keeping the owner safe :)
+
+It's a simple plane. It has great paint. Light. Flies fast. Can carry two heavy people or two lighter people and 60 lbs of bags. When I'm heavy on people and bags, I try to land with half tanks to help my CG. Most light-engined RV-6 examples are biased aft-CG from what I gather.
 
 While Brooks owned N134JB, it has gone through a tire change, brake changes, minor panel "upgrades" such as an IPAD mount and SIRS Navigator compass, application of sweet stickers, and a condition inspection performed May 2019 by a fastidious A&P.
 
 Most notably, N134JB received a new Catto 3-blade propeller pitched to perform well at high density altitudes seen at Boulder, Colorado. This propeller was added after the previous Felix propeller was rained on and then frozen leading to delamination one fateful hangar-less night spent in Pennsylvania at Christmas time. During the 8 week build time for the Catto Propeller, the aircraft flew 50 hours or so with a Pacesetter propeller and no-spinner. Now with the Catto Propeller the aircraft performs as good as it could be expected to with a Lycoming )-320 and tuned Vetterman exhaust.
+
+I really love this plane. Flew my partner and I to camp at Oshkosh in 2019 and expect to take it to the Reno Air Races in September 2019. But I am ready to break into competition aerobatics with a vengeance and so it is time for me to prepare for that by putting N134JB up for sale.
+
+Things that I intend to buy soon, but may not get to before this plane sells:
+
+- ADS-B wingtip solution from UAVIONIX.
+- Dynon D3 Pocket Panel for the vertical compass card 6-pack hole. drop in replacement for $900. Nice.
+- New tires and rotate the current ones.
+- More fuel.
 
 ## Details
 
@@ -44,6 +55,8 @@ Since May 2019, flies at least once every two weeks. The first 6 months after pu
 * Compressions 72, 78, 78, 79 (May 2019)
 * Vetterman Exhaust
 * Slick mags
+* Bendix radios. Solid.
+* Transponder KT76A. Replace for $150 or less. More like $50 now probably.
 * screens and 25 hour oil changes (15-50)
 * 995lb empty weight on weight and balance.
 * Simple day and night VFR panel. No attitude indicator. I would consider putting Dynon D3 Pocket Panel in the vertical compass hole.
@@ -53,6 +66,8 @@ Since May 2019, flies at least once every two weeks. The first 6 months after pu
 * Catto 3-blade with Nickle leading edges. White and Red tips. Carbon spinner. Sexy.
 * 10lb Saber crush plate to aid weight and balance. Crust plate inside spinner. I would happily upgrade to 20lb crush plate to add further stability.
 * 19 gal wing tanks on each side.
+* Replaced with brand new fuel caps.
+* Replaced flap pushrods with new titanium hex pushrods from Van's. I didn't want the old tap-it-yourself builder installed ones.
 * June 2019 Transponder check. New cable to replace worn transponder coax.
 
 ## Squawks/TODO
@@ -61,5 +76,10 @@ Since May 2019, flies at least once every two weeks. The first 6 months after pu
 * No ADSB yet.
 * Slick Mags should probably be serviced soon. Engine performs great, but they are due.
 * Slight hydraulic leak from plastic brake fittings. Never affected performance, and never needs top-off between oil changes in the reservoir more frequently than 100 hours of flying or more.
+* Cracked paint ahead of canopy, aft of cowling. Nothing to do but fly it.
+* tiny crack in canopy on right side, out of view, and covered with sticker by previous owner before I ever touched the plane.
+* Sloppy foam-fill fix for the elevator skin crack that is a known service bulletin whatch item for the early RVs that had thinner aluminum skins on the elevator. The foam fill slightly puckered the trailing edge of the right elevator half. No issues other than it looking less than perfect. Oh well. This fix happened a few hundred hours of flying ago by the builder.
+
+
 
 
