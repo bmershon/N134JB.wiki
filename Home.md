@@ -6,6 +6,10 @@
 
 ![](https://github.com/bmershon/N134JB/raw/master/photos/46691979874_634c4f93c9_k.jpg)
 
+![](https://github.com/bmershon/N134JB/raw/master/photos/48442042087_c6f6466304_k.jpg)
+
+![](https://github.com/bmershon/N134JB/raw/master/photos/48367859541_06408259fd_k.jpg)
+
 ## Logbooks
 
 - [Scans](https://github.com/bmershon/N134JB/tree/master/documents)
