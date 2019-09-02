@@ -1,6 +1,43 @@
 # N134JB Van's Aircraft RV-6 ("Kismet")
 
 ![](https://github.com/bmershon/N134JB/raw/master/photos/44147206140_46b7a43d2d_o.jpg)
-Here you can find all the pictures, logs, and general information you need to know.
+
+## Why are you selling?
+
+I want to buy a Yak 55M. Real bad.
+
+## Background
+
+N134JB was built in one year by EAA Tech Jim Bengston from 1993 to 1994. It was flown 1,300 hours before it was purchased by Brooks Mershon in May 2018. From May 2018 to date, Brooks flew N134JB regularly, making 391 landings over the course of 261 hours of flying. And still counting.
+
+While Brooks owned N134JB, it has gone through a tire change, brake changes, minor panel "upgrades" such as an IPAD mount and SIRS Navigator compass, application of sweet stickers, and a condition inspection performed May 2019 by a fastidious A&P.
+
+Most notably, N134JB received a new Catto 3-blade propeller pitched to perform well at high density altitudes seen at Boulder, Colorado. This propeller was added after the previous Felix propeller was rained on and then frozen leading to delamination one fateful hangar-less night spent in Pennsylvania at Christmas time. During the 8 week build time for the Catto Propeller, the aircraft flew 50 hours or so with a Pacesetter propeller and no-spinner. Now with the Catto Propeller the aircraft performs as good as it could be expected to with a Lycoming )-320 and tuned Vetterman exhaust.
+
+## Details
+
+Since May 2019, flies at least once every two weeks. The first 6 months after purchasing in May 2019, it flew 4 days per week. Now I save myself for long trips, like Oshkosh and Reno and so on.
+
+* Lycoming O-320 making 160hp.
+* Compressions 72, 78, 78, 79 (May 2019)
+* Vetterman Exhaust
+* Slick mags
+* screens and 25 hour oil changes (15-50)
+* 995lb empty weight on weight and balance.
+* Simple day and night VFR panel. No attitude indicator. I would consider putting Dynon D3 Pocket Panel in the vertical compass hole.
+* Sirs Navigator compass.
+* Replaced rudder pedals with brand new Van's welded torque tubes to address service bulletin regarding gussets which must be added to ensure rudder pedal welds do not fail.
+* Lightweight tailwheel.
+* Catto 3-blade with Nickle leading edges. White and Red tips. Carbon spinner. Sexy.
+* 10lb Saber crush plate to aid weight and balance. Crust plate inside spinner. I would happily upgrade to 20lb crush plate to add further stability.
+* 19 gal wing tanks on each side.
+* June 2019 Transponder check. New cable to replace worn transponder coax.
+
+## Squawks/TODO
+
+* Very slight weeping from fuel selector. I wipe leakage away every once in a while. O-ring probably needs to be replaced.
+* No ADSB yet.
+* Slick Mags should probably be serviced soon. Engine performs great, but they are due.
+* Slight hydraulic leak from plastic brake fittings. Never affected performance, and never needs top-off between oil changes in the reservoir more frequently than 100 hours of flying or more.
 
 
