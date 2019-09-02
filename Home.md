@@ -58,6 +58,8 @@ Since May 2019, flies at least once every two weeks. The first 6 months after pu
 * Bendix radios. Solid.
 * Transponder KT76A. Replace for $150 or less. More like $50 now probably.
 * screens and 25 hour oil changes (15-50)
+* Upgraded landing light to BAJA designs Squadron Pro. Stupid bright. Only on right side, but spills over to allow me to land at night and see runway well in the roundout to flair.
+* LED beacon light on belly.
 * 995lb empty weight on weight and balance.
 * Simple day and night VFR panel. No attitude indicator. I would consider putting Dynon D3 Pocket Panel in the vertical compass hole.
 * Sirs Navigator compass.
