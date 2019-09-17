@@ -74,16 +74,5 @@ Since May 2019, flies at least once every two weeks. The first 6 months after pu
 * June 2019 Transponder check. New cable to replace worn transponder coax.
 * Excellent canopy cover. Custom fit and custom matched color. Sexy.
 
-## Squawks/TODO
-
-* Very slight weeping from fuel selector. I wipe leakage away every once in a while. O-ring probably needs to be replaced.
-* No ADSB yet.
-* Slick Mags should probably be serviced soon. Engine performs great, but they are due.
-* Slight hydraulic leak from plastic brake fittings. Never affected performance, and never needs top-off between oil changes in the reservoir more frequently than 100 hours of flying or more.
-* Cracked paint ahead of canopy, aft of cowling. Nothing to do but fly it.
-* tiny crack in canopy on right side, out of view, and covered with sticker by previous owner before I ever touched the plane.
-* Sloppy foam-fill fix for the elevator skin crack that is a known service bulletin whatch item for the early RVs that had thinner aluminum skins on the elevator. The foam fill slightly puckered the trailing edge of the right elevator half. No issues other than it looking less than perfect. Oh well. This fix happened a few hundred hours of flying ago by the builder.
-
-
 
 
