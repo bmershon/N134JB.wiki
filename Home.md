@@ -1,4 +1,6 @@
-# FOR SALE N134JB Van's RV-6 ("Kismet")
+# FOR SALE
+
+## N134JB Van's RV-6 ("Kismet")
 
 ### Asking $48,000
 
