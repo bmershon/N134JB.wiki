@@ -41,17 +41,18 @@ N134JB was built in one year by EAA Tech Jim Bengston from 1993 to 1994. It was 
 
 It's a simple plane. It has great paint. Light. Flies fast. Can carry two heavy people or two lighter people and 60 lbs of bags. When I'm heavy on people and bags, I try to land with half tanks to help my CG. Most light-engined RV-6 examples are biased aft-CG from what I gather.
 
-While Brooks owned N134JB, it has gone through a tire change, brake changes, minor panel "upgrades" such as an IPAD mount and SIRS Navigator compass, application of sweet stickers, and a condition inspection performed May 2019 by a fastidious A&P.
+While Brooks owned N134JB, it has gone through a tire change, brake changes, minor panel "upgrades" such as an IPAD mount and SIRS Navigator compass, application of sweet stickers, and a condition inspection performed May 2019 by a fastidious A&P. I also put a sump heater  (250W Wolverine model 16 truck sump heater with blue high temp silicone sealant) on it for when I had it in an unheated hangar. Certainly never cold-started under my ownership. Now it lives in a heated hangar. When traveling, you need a regular extension cord and a blanket to ensure the engine is toasty. If left plugged in overnight and insulated, the whole engine will be a uniform temperature.
 
-Most notably, N134JB received a new Catto 3-blade propeller pitched to perform well at high density altitudes seen at Boulder, Colorado. This propeller was added after the previous Felix propeller was rained on and then frozen leading to delamination one fateful hangar-less night spent in Pennsylvania at Christmas time. During the 8 week build time for the Catto Propeller, the aircraft flew 50 hours or so with a Pacesetter propeller and no-spinner. Now with the Catto Propeller the aircraft performs as good as it could be expected to with a Lycoming )-320 and tuned Vetterman exhaust.
+Most notably, N134JB received a new Catto 3-blade propeller pitched to perform well at high density altitudes seen at Boulder, Colorado. This propeller was added after the previous Felix propeller was rained on and then frozen leading to delamination one fateful hangar-less night spent in Pennsylvania at Christmas time. During the 8 week build time for the Catto Propeller, the aircraft flew 50 hours or so with a Pacesetter propeller and no-spinner. Now with the Catto Propeller the aircraft performs as good as it could be expected to with a Lycoming O-320 and tuned Vetterman exhaust.
 
 I really love this plane. Flew my partner and I to camp at Oshkosh in 2019 and expect to take it to the Reno Air Races in September 2019. But I am ready to break into competition aerobatics with a vengeance and so it is time for me to prepare for that by putting N134JB up for sale.
 
 Things that I intend to buy soon, but may not get to before this plane sells:
 
 - ADS-B wingtip solution from UAVIONIX.
-- Dynon D3 Pocket Panel for the vertical compass card 6-pack hole. drop in replacement for $900. Nice.
-- New tires and rotate the current ones.
+- ~~Dynon D3 Pocket Panel.~~ Done. Works great!
+- ~~New tires and rotate the current ones.~~ Done.
+- ~~New spark plugs and check timing.~~ Done, timed to 50rpm perfectly equal drop. Nice.
 - More fuel.
 
 ## Details
