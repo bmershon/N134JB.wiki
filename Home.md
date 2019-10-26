@@ -26,6 +26,11 @@ Brooks Mershon | 720 933 ten79 (leave message or text, I might be flying!)
 
 ![](https://github.com/bmershon/N134JB/raw/master/photos/48367859541_06408259fd_k.jpg)
 
+![](https://raw.githubusercontent.com/bmershon/N134JB/master/photos/IMG_20191012_174017.jpg)
+
+![](https://raw.githubusercontent.com/bmershon/N134JB/master/photos/IMG_20191012_174110.jpg)
+![](https://raw.githubusercontent.com/bmershon/N134JB/master/photos/IMG_20191014_131918.jpg)
+
 ## Logbooks
 
 - [Scans](https://github.com/bmershon/N134JB/tree/master/documents)
