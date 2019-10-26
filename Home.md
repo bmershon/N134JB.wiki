@@ -14,6 +14,10 @@ Brooks Mershon | 720 9treetree ten79 (leave message or text, I might be flying!)
 
 ![](https://github.com/bmershon/N134JB/raw/master/photos/n134jb.jpg)
 
+![](https://github.com/bmershon/N134JB/raw/master/photos/IMG_20191007_101431%20(1).jpg)
+
+![](https://raw.githubusercontent.com/bmershon/N134JB/master/photos/IMG_20191007_101434%20(1).jpg)
+
 ![](https://github.com/bmershon/N134JB/raw/master/photos/45241192044_3dd45687d0_o.jpg)
 
 ![](https://github.com/bmershon/N134JB/raw/master/photos/46691979874_634c4f93c9_k.jpg)
