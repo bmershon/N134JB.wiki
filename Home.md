@@ -4,7 +4,7 @@
 
 ### Asking $48,000
 
-Brooks Mershon | 720 9treetree ten79 (leave message or text, I might be flying!)
+Brooks Mershon | 720 933 ten79 (leave message or text, I might be flying!)
 
 ![](https://github.com/bmershon/N134JB/raw/master/photos/44147206140_46b7a43d2d_o.jpg)
 
