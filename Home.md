@@ -58,43 +58,59 @@ While Brooks owned N134JB, it has gone through a tire change, brake changes, min
 
 Most notably, N134JB received a new Catto 3-blade propeller pitched to perform well at high density altitudes seen at Boulder, Colorado. This propeller was added after the previous Felix propeller was rained on and then frozen leading to delamination one fateful hangar-less night spent in Pennsylvania at Christmas time. During the 8 week build time for the Catto Propeller, the aircraft flew 50 hours or so with a Pacesetter propeller and no-spinner. Now with the Catto Propeller the aircraft performs as good as it could be expected to with a Lycoming O-320 and tuned Vetterman exhaust.
 
-I really love this plane. Flew my partner and I to camp at Oshkosh in 2019 and expect to take it to the Reno Air Races in September 2019. But I am ready to break into competition aerobatics with a vengeance and so it is time for me to prepare for that by putting N134JB up for sale.
+I really love this plane. Flew my partner and I to camp at Oshkosh in 2019. Took it to the 2019 Reno Air Races, parked at Reno-Tahoe. But I am ready to break into competition aerobatics with a vengeance and so it is time for me to prepare for that by putting N134JB up for sale. Got a biplane and don't need two planes.
 
 Things that I intend to buy soon, but may not get to before this plane sells:
 
-- ADS-B wingtip solution from UAVIONIX.
-- ~~Dynon D3 Pocket Panel.~~ Done. Works great!
-- ~~New tires and rotate the current ones.~~ Done.
-- ~~New spark plugs and check timing.~~ Done, timed to 50rpm perfectly equal drop. Nice.
-- More fuel.
+**ADS-B out via UAT Echo with SkyFyx EXT (the GPS in/out).**
 
 ## Details
 
 Since May 2019, flies at least once every two weeks. The first 6 months after purchasing in May 2019, it flew 4 days per week. Now I save myself for long trips, like Oshkosh and Reno and so on.
 
-* 200 mph, 8,000 ft, hot day, 2740 rpm, Catto 3-blade (pull power back for reasonable cruise, fuel flow, and rpms)
-* Lycoming O-320 making 160hp.
-* Tach ~1550 hours since new and counting
-* Compressions 72, 78, 78, 79 (May 2019)
-* Vetterman Exhaust
-* Slick mags
-* Bendix radios. Solid.
-* Transponder KT76A. Replace for $150 or less. More like $50 now probably.
-* screens and 25 hour oil changes (15-50)
-* Upgraded landing light to BAJA designs Squadron Pro. Stupid bright. Only on right side, but spills over to allow me to land at night and see runway well in the roundout to flair.
-* LED beacon light on belly.
-* 995lb empty weight on weight and balance.
-* Simple day and night VFR panel. No attitude indicator. I would consider putting Dynon D3 Pocket Panel in the vertical compass hole.
-* Sirs Navigator compass.
-* Replaced rudder pedals with brand new Van's welded torque tubes to address service bulletin regarding gussets which must be added to ensure rudder pedal welds do not fail.
-* Lightweight tailwheel.
-* Catto 3-blade with Nickle leading edges. White and Red tips. Carbon spinner. Sexy.
-* 10lb Saber crush plate to aid weight and balance. Crust plate inside spinner. I would happily upgrade to 20lb crush plate to add further stability.
-* 19 gal wing tanks on each side.
-* Replaced with brand new fuel caps.
-* Replaced flap pushrods with new titanium hex pushrods from Van's. I didn't want the old tap-it-yourself builder installed ones.
-* June 2019 Transponder check. New cable to replace worn transponder coax.
-* Excellent canopy cover. Custom fit and custom matched color. Sexy.
+## FAQ
 
+### How fast is it?
 
+173 knots true.
 
+### How much does it weigh?
+
+995 lbs on the paperwork.
+
+### How much fuel?
+
+Van's stock 38 gallons.
+
+### What's the range?
+
+2.5 hour legs gets you 400nm away at 160 knots, which is a nice speed for lower fuel burn.
+
+This leaves 1.5+ hours of fuel onboard, and that's how I like to fly it.
+
+### Does it come with other stuff?
+
+- ADS-B solution is currently being installed. Echo UAT from uavionix.
+- Excellent canopy cover.
+- Tow bar
+- Logbooks, historical receipts and invoices, watercolor paintings of alternate paint schemes form the builder
+- foam cowl plugs
+- pitot cover
+- wing tiedown rings that screw into the plane
+- ipad ram mount
+
+### Can I get a demo flight?
+
+Totally. We'll land at 5 airports in an hour if you'd like.
+
+### Will you deliver it? I don't have a tailwheel endorsement.
+
+Yes, for cost of fuel and return airline ticket. Fortunately, fuel burn isn't too bad!
+
+### Will you transition me in the plane? I need an insurance sign-off.
+
+While I'd love to, I'm a CFI for gliders and am not yet a CFI for ASEL. Most insurance companies need a CFI, but fear not, there are lots of them around and many with RV experience. It's just an airplane :)
+
+### How do I know what you did with the plane over the last year?
+
+See the [videos](https://www.youtube.com/user/BrooksMershon/videos).
