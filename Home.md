@@ -103,6 +103,10 @@ This leaves 1.5+ hours of fuel onboard, and that's how I like to fly it.
 
 Totally. We'll land at 5 airports in an hour if you'd like.
 
+I'd ask that you email brooksmershon at gmail dot com to schedule that with me. Too many things on my phone lately.
+
+It's based at KLMO and I live 2 minutes from the hangar.
+
 ### Will you deliver it? I don't have a tailwheel endorsement.
 
 Yes, for cost of fuel and return airline ticket. Fortunately, fuel burn isn't too bad!
