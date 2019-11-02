@@ -72,7 +72,11 @@ Since May 2019, flies at least once every two weeks. The first 6 months after pu
 
 - There is a slight pucker to the right elevator half trailing edge that resulted from the builder foam filling as a way to address a service bulletin for cracking elevator skins. The light elevator skins on early vintage RVs were subsequently increased in thickness. Not a structural issue. Doesn't affect how it flies. Safe at Vne (I've tested it...) and simply an annoying cosmetic flaw.
 
+![](https://raw.githubusercontent.com/bmershon/N134JB/master/photos/IMG_20191031_174659.jpg)
 
+![](https://raw.githubusercontent.com/bmershon/N134JB/master/photos/IMG_20191031_174704.jpg)
+
+![](https://raw.githubusercontent.com/bmershon/N134JB/master/photos/IMG_20191031_174710.jpg)
 
 ## FAQ
 
