@@ -68,6 +68,12 @@ Things that I intend to buy soon, but may not get to before this plane sells:
 
 Since May 2019, flies at least once every two weeks. The first 6 months after purchasing in May 2019, it flew 4 days per week. Now I save myself for long trips, like Oshkosh and Reno and so on.
 
+## Squawks
+
+- There is a slight pucker to the right elevator half trailing edge that resulted from the builder foam filling as a way to address a service bulletin for cracking elevator skins. The light elevator skins on early vintage RVs were subsequently increased in thickness. Not a structural issue. Doesn't affect how it flies. Safe at Vne (I've tested it...) and simply an annoying cosmetic flaw.
+
+
+
 ## FAQ
 
 ### How fast is it?
