@@ -1,4 +1,4 @@
-# FOR SALE
+# SOLD
 
 ## N134JB Van's RV-6 ("Kismet")
 
